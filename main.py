@@ -12,8 +12,8 @@ user_states = {}
 user_data = {}
 
 # ⚠️ БЛОК НАСТРОЙКИ СТАВОК И СУБСИДИЙ ⚠️
-RATE_1 = 12.79
-SUBSIDY_1 = 12.08
+RATE_1 = 12.89
+SUBSIDY_1 = 11.14
 MIN_PV_1 = 20.1 
 
 RATE_2 = 12.99
